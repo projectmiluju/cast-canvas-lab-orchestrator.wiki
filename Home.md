@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Welcome to the cast-canvas-lab-orchestrator wiki!
-=======
 # CastCanvas Lab Orchestrator Wiki
 
 CastCanvas Lab 전체 레포를 조율하는 공용 위키입니다.
@@ -55,4 +52,3 @@ CastCanvas Lab 전체 레포를 조율하는 공용 위키입니다.
 - 위키는 요약과 진입점만 제공합니다.
 - 계약, 태스크, 아키텍처의 단일 소스는 레포 안 Markdown 문서입니다.
 - 구현 세부사항은 각 레포 문서를 우선합니다.
->>>>>>> 7531e73 (docs: 오케스트레이터 공용 위키 초기 페이지 추가)
